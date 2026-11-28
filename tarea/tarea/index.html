@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarea Lab 08 - Lista de Tareas</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 30px auto; line-height: 1.5; }
+    section { border: 1px solid #ccc; padding: 16px; border-radius: 6px; }
+    form { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+    input, select, button { padding: 6px 10px; }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 8px; border-bottom: 1px solid #eee; gap: 8px; }
+    .acciones { display: flex; gap: 6px; }
+    .completada span { text-decoration: line-through; color: #7f8c8d; }
+    .error { color: #c0392b; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Gestor de Tareas Interactivo</h1>
+
+  <section>
+    <form id="formTarea">
+      <input id="tituloTarea" type="text" placeholder="Escribe una tarea...">
+      <select id="prioridadTarea">
+        <option value="Alta">Prioridad Alta</option>
+        <option value="Media" selected>Prioridad Media</option>
+        <option value="Baja">Prioridad Baja</option>
+      </select>
+      <button type="submit">Agregar</button>
+    </form>
+    <p id="mensajeError" class="error"></p>
+    <ul id="listaTareas"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
